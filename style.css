@@ -1,0 +1,146 @@
+*{
+  box-sizing: border-box;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    'he'
+    'na'
+    'ar';
+    width: 80%;
+    margin: auto auto;
+    background-color: pink;
+}
+
+header{
+    grid-area: he;
+    background-color: green;
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+    position: fixed;
+    z-index: 100;
+    width: 80%;
+}
+
+nav{
+    grid-area: na;
+    margin-bottom: 10px;
+    border: 1px solid cyan;
+    padding-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    'fel cart';
+}
+
+nav ul{
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+nav ul li {
+    background-color: black;
+    margin: 10px;
+    display: inline;
+    padding: 1% 5%;
+    margin: 0;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li:hover{
+    background-color: gray;
+}
+
+#le{
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 10px;
+}
+
+#szol{
+    position: relative;
+}
+
+#szol:hover #le{
+    display: block;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+#cart{
+    position: relative;
+    width: 20px;
+}
+
+#cart a{
+    text-decoration: none;
+}
+
+#szam{
+    position: absolute;
+    top: -15px;
+    right: -12px;
+    background-color: red;
+    color: white;
+    height: 20px;
+    width: 20px;
+    border-radius: 15px;
+    padding: 5px;
+    font-size: 8pt;
+}
+
+article{
+    grid-area: ar;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    margin: auto;
+    gap: 100px;
+}
+
+.keret{
+    border: 3px solid black;
+    
+}
+
+.keret img{
+    width: 100%;
+}
+
+.felirat{
+    background-color: purple;
+    width: fit-content;
+    padding: 5px;
+    color: white;
+    border-radius: 10px;
+    position: relative;
+    top: 50px;
+    right: -150px;
+
+}
+
+.keret .leiras,.rating{
+    margin: 10px;
+}
+
+.stars-filled{
+    color: rgb(201, 201, 90);
+    max-width: 36%;
+    position: relative;
+    top: 21px;
+    right: 0px;
+    overflow: hidden;
+}
+
+.stars-empty{
+    color: gray;
+}
